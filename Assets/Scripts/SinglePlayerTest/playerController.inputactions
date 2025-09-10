@@ -1,0 +1,54 @@
+{
+    "name": "playerController",
+    "maps": [
+        {
+            "name": "movements",
+            "id": "c33c1902-12aa-4a76-bbd6-dc52847fdf5c",
+            "actions": [
+                {
+                    "name": "input",
+                    "type": "Value",
+                    "id": "f6b6a173-289e-40c8-a0b6-ec1c357b764b",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Fire",
+                    "type": "Button",
+                    "id": "89457ce2-e956-4b16-a15a-10fa9eb71ac2",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "31afc494-b338-4bd2-a1a7-d0d3029c908a",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "input",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c22c9616-f723-450c-a2e8-5cdd2278fa51",
+                    "path": "<Gamepad>/buttonEast",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Fire",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
